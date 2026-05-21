@@ -1,0 +1,781 @@
+[
+  {
+    "id": 1,
+    "title": "Canyon Tours – Golden Arizona Sunset Experience",
+    "location": "Arizona, USA",
+    "days": 3,
+    "rating": 4.8,
+    "reviewsCount": 212,
+    "price": 149,
+    "tag": "Adventure",
+    "img": "https://images.pexels.com/photos/30694521/pexels-photo-30694521.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/30694521/pexels-photo-30694521.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1586298/pexels-photo-1586298.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/931018/pexels-photo-931018.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "description": "Experience the ultimate Arizona desert adventure. Hike along the dramatic sandstone rim of the Grand Canyon as the sky changes from amber to crimson, and capture once-in-a-lifetime photos of the canyon's deep chasms under the guidance of our expert survivalist guides.",
+    "highlights": [
+      "Guaranteed sunset views over the canyon's deepest chasms",
+      "Led by professional desert survivalists & geological guides",
+      "Includes stargazing session with state-of-the-art telescopes",
+      "Premium glamping accommodations under the starry desert sky"
+    ],
+    "included": [
+      "2 nights luxury glamping tent accommodation",
+      "All meals, snacks, and purified hydration packs",
+      "Professional expert-guided hiking tours",
+      "National Park entry permits and safety equipment"
+    ],
+    "excluded": [
+      "Travel insurance (available as add-on)",
+      "Gratuities for the field guides",
+      "Personal items and gear rentals"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival & Sunset Rim Walk",
+        "description": "Arrive at the base camp, settle into your premium glamping tent, and join your group for an evening walk along the canyon rim followed by a campfire welcome dinner."
+      },
+      {
+        "day": 2,
+        "title": "Deep Canyon Descent & Stargazing",
+        "description": "Embark on an early morning descent into the canyon trails to explore ancient rock layers, return for an afternoon relaxation session, and top the night off with a Guided Stargazing and telescope experience."
+      },
+      {
+        "day": 3,
+        "title": "Horseshoe Bend Visit & Departure",
+        "description": "Drive out to the famous Horseshoe Bend overlook for morning photography, enjoy a final group brunch, and depart for Phoenix Airport."
+      }
+    ],
+    "availableDates": ["2026-06-12", "2026-06-25", "2026-07-10", "2026-07-28"],
+    "maxTravelers": 12,
+    "type": "Adventure",
+    "reviews": [
+      {
+        "name": "Sarah Jenkins",
+        "rating": 5,
+        "date": "2026-04-10",
+        "text": "Absolutely breathtaking. The sunset was incredible and our guide knew the best secret spots away from the crowds!",
+        "avatar": "https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=150"
+      },
+      {
+        "name": "Michael Chen",
+        "rating": 4,
+        "date": "2026-03-22",
+        "text": "Glamping tents were very comfortable. Hiking is moderately tough but totally worth it for the views.",
+        "avatar": "https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=150"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Iceland Northern Lights Walking Tour & Glacier Visit",
+    "location": "Reykjavik, Iceland",
+    "days": 5,
+    "rating": 4.9,
+    "reviewsCount": 318,
+    "price": 399,
+    "tag": "Nature",
+    "img": "https://images.pexels.com/photos/5724188/pexels-photo-5724188.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/5724188/pexels-photo-5724188.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3617500/pexels-photo-3617500.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3052361/pexels-photo-3052361.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "description": "Embark on an epic journey to Iceland. Discover the magical glow of the Aurora Borealis in the Icelandic countryside, explore pristine glaciers, witness boiling geysers, and take a soothing dip in the world-famous geothermal waters of the Blue Lagoon.",
+    "highlights": [
+      "Guided hunts for the elusive Northern Lights at secret viewing points",
+      "Glacier hiking adventure with certified crampon instruction",
+      "Golden Circle highlights including Gullfoss and Geysir",
+      "Entry and towel hire included for the soothing Blue Lagoon spa"
+    ],
+    "included": [
+      "4 nights premium hotel accommodation in Reykjavik",
+      "Daily hot buffet breakfasts",
+      "Private bus transport to all sightseeing areas",
+      "Professional English-speaking tour escort"
+    ],
+    "excluded": [
+      "International flights to Keflavik",
+      "Dinners and lunches (unless specified)",
+      "Optional helicopter tour upgrades"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Reykjavik & Northern Lights Chase",
+        "description": "Land in Keflavik, check in to your city hotel, and spend the day exploring Reykjavik before boarding the night bus to hunt the magical Northern Lights."
+      },
+      {
+        "day": 2,
+        "title": "Golden Circle Wonders",
+        "description": "Explore Gullfoss waterfall, the bubbling geysers at Geysir, and the historical Thingvellir National Park where tectonic plates meet."
+      },
+      {
+        "day": 3,
+        "title": "South Coast & Glacier Hike",
+        "description": "Walk along the black sands of Reynisfjara beach, view Seljalandsfoss waterfall, and gear up for a glacier walk on Solheimajokull."
+      },
+      {
+        "day": 4,
+        "title": "Blue Lagoon Geothermal Soak",
+        "description": "Relax and recover in the mineral-rich geothermal hot waters of the Blue Lagoon with premium face mask treatments."
+      },
+      {
+        "day": 5,
+        "title": "Farewell Reykjavik",
+        "description": "Morning souvenir shopping and transfer back to Keflavik airport for departure."
+      }
+    ],
+    "availableDates": ["2026-10-15", "2026-11-05", "2026-12-01", "2026-12-20"],
+    "maxTravelers": 15,
+    "type": "Nature",
+    "reviews": [
+      {
+        "name": "Emily Frost",
+        "rating": 5,
+        "date": "2026-02-14",
+        "text": "The Northern Lights danced across the sky on our second night! Incredible itinerary and our guide was so passionate about Icelandic legends.",
+        "avatar": "https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=150"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Machu Picchu Inca Trail Adventure Trek 4-Day Tour",
+    "location": "Cusco, Peru",
+    "days": 4,
+    "rating": 4.7,
+    "reviewsCount": 465,
+    "price": 289,
+    "tag": "Trekking",
+    "img": "https://images.pexels.com/photos/18662534/pexels-photo-18662534.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/18662534/pexels-photo-18662534.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2563681/pexels-photo-2563681.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2929906/pexels-photo-2929906.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "description": "Follow the legendary path of the Incas. Hike over spectacular mountain passes, wander through lush cloud forests, and explore hidden archaeological ruins along the classic Inca Trail, culminating in the sunrise arrival at the Sun Gate of Machu Picchu.",
+    "highlights": [
+      "Full trekking permits and local Quechua guides & porters",
+      "Arrive at Machu Picchu at dawn through the majestic Sun Gate",
+      "Camp under the Andean sky with freshly prepared hot meals",
+      "Explore hidden ruins only accessible to hikers along the trail"
+    ],
+    "included": [
+      "Certified local guides and professional camp crew",
+      "All camping equipment (tents, pads, cooking gear)",
+      "Machu Picchu entry ticket and returning train ticket",
+      "All meals during the trek prepared by a professional chef"
+    ],
+    "excluded": [
+      "Sleeping bags (can be rented locally)",
+      "First day breakfast and last day lunch",
+      "Tips for the trekking porters and chef"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Cusco to Wayllabamba",
+        "description": "Transfer to km 82, meet the porter crew, and cross the Urubamba river to begin a gentle ascent to our first campsite at Wayllabamba."
+      },
+      {
+        "day": 2,
+        "title": "Dead Woman's Pass Ascent",
+        "description": "The most challenging day. Climb through mystical cloud forests to reach Dead Woman's Pass (4,215m) before descending into the Pacaymayo Valley."
+      },
+      {
+        "day": 3,
+        "title": "Phuyupatamarca & Winay Wayna ruins",
+        "description": "Cross the second pass, explore the beautiful ruins of Sayacmarca and Phuyupatamarca, and camp close to the final checkpoint at Winay Wayna."
+      },
+      {
+        "day": 4,
+        "title": "Sun Gate Sunrise & Machu Picchu tour",
+        "description": "Wake early to hike the final stretch, arrive at the Sun Gate (Intipunku) for sunrise views over Machu Picchu, enjoy a 2-hour guided tour, and take the afternoon train back to Cusco."
+      }
+    ],
+    "availableDates": ["2026-05-10", "2026-06-05", "2026-07-20", "2026-08-15"],
+    "maxTravelers": 10,
+    "type": "Adventure",
+    "reviews": [
+      {
+        "name": "Marcus Aurelius",
+        "rating": 5,
+        "date": "2026-05-01",
+        "text": "Life-changing trek. The porters are superheroes and the food they cooked was better than most restaurants in Cusco!",
+        "avatar": "https://images.pexels.com/photos/91227/pexels-photo-91227.jpeg?auto=compress&cs=tinysrgb&w=150"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Amalfi Coast Private Sailing Tour with Lunch",
+    "location": "Amalfi, Italy",
+    "days": 1,
+    "rating": 4.9,
+    "reviewsCount": 578,
+    "price": 179,
+    "tag": "Cruise",
+    "img": "https://images.pexels.com/photos/2998783/pexels-photo-2998783.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/2998783/pexels-photo-2998783.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1450372/pexels-photo-1450372.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/1583151/pexels-photo-1583151.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "description": "Sail across the crystalline waters of the Tyrrhenian Sea. Cruise past Positano, Praiano, and Amalfi, dive into secluded coves accessible only by boat, and enjoy an authentic caprese lunch prepared on board by our Italian skipper.",
+    "highlights": [
+      "Private boat cruise along Positano and Sorrento cliffs",
+      "Stop for swimming and snorkeling in emerald grottos",
+      "Fresh Italian pasta & Caprese lunch served with local wine",
+      "Skip-the-line itinerary customizable to your pace"
+    ],
+    "included": [
+      "Private sailing skipper and fuel fees",
+      "Snorkeling masks and floatation gear",
+      "Lunch, snacks, limoncello, and open bar (beer/wine/soda)",
+      "Beach towels and onboard shower access"
+    ],
+    "excluded": [
+      "Hotel pick-up and drop-off",
+      "Entrance fees to premium grottos (€15 per person)",
+      "Tour guide inside coastal towns"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Sailing, Snorkeling & Positano Harbor Walk",
+        "description": "Embark from Sorrento port at 9:00 AM, sail along ancient roman ruins, stop for swimming at Furore Fjord, enjoy lunch onboard, dock at Positano for 1 hour of free exploration, and return to Sorrento by sunset."
+      }
+    ],
+    "availableDates": ["2026-06-01", "2026-06-15", "2026-07-01", "2026-07-15", "2026-08-01"],
+    "maxTravelers": 8,
+    "type": "Cruise",
+    "reviews": []
+  },
+  {
+    "id": 11,
+    "title": "New York City – Golden Skyline Night Tour by Bus",
+    "location": "New York, USA",
+    "days": 1,
+    "rating": 4.6,
+    "reviewsCount": 890,
+    "price": 89,
+    "tag": "City",
+    "img": "https://images.pexels.com/photos/15481199/pexels-photo-15481199.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/15481199/pexels-photo-15481199.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/378570/pexels-photo-378570.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "description": "See the City That Never Sleeps illuminated in all its glory. Climb aboard our double-decker open-top bus for a guided tour of Times Square, Central Park, the Empire State Building, and cross the Brooklyn Bridge for breathtaking skyline panoramas.",
+    "highlights": [
+      "Open-top double-decker bus with panoramic NYC views",
+      "Live English narration highlighting secret city histories",
+      "Cross the iconic Brooklyn Bridge for skyline photo stops",
+      "Includes a voucher for a top NYC rooftop lounge drink"
+    ],
+    "included": [
+      "Bus ticket valid for the 3-hour evening loop",
+      "Interactive audio guide in 6 languages",
+      "Complimentary headphones and warm fleece blankets",
+      "Local discount vouchers booklet"
+    ],
+    "excluded": [
+      "Hotel drop-off and pickup",
+      "Meals and beverages",
+      "Gratuities for the live narrator"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Manhattan & Brooklyn Loop",
+        "description": "Board at Times Square at 7:30 PM, tour through Greenwich Village and Chinatown, cross the Brooklyn Bridge for a 20-minute photo stop at DUMBO, and return via Grand Central Terminal."
+      }
+    ],
+    "availableDates": ["2026-05-22", "2026-05-23", "2026-05-24", "2026-05-25"],
+    "maxTravelers": 40,
+    "type": "City",
+    "reviews": []
+  },
+  {
+    "id": 12,
+    "title": "Tokyo Street Food and Culture Full-Day Walking Tour",
+    "location": "Tokyo, Japan",
+    "days": 1,
+    "rating": 4.8,
+    "reviewsCount": 634,
+    "price": 65,
+    "tag": "Food",
+    "img": "https://images.pexels.com/photos/34013890/pexels-photo-34013890.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/34013890/pexels-photo-34013890.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/2014708/pexels-photo-2014708.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "description": "Taste your way through Tokyo's vibrant alleys. Explore historical markets, try fresh sushi, yakitori skewers, and freshly made taiyaki cakes, and learn about Japanese food culture from our licensed guide.",
+    "highlights": [
+      "Tasting of 10+ authentic street food delicacies",
+      "Walk through Tsukiji Outer Market and historic Asakusa",
+      "Learn sake pairing techniques at a local family-owned store",
+      "Small-group tour ensuring a personal and interactive atmosphere"
+    ],
+    "included": [
+      "All food tastings and sake sample costs",
+      "Licensed English-speaking local foodie guide",
+      "Metropolitan Subway day-pass ticket",
+      "Custom Tokyo Food Map booklet"
+    ],
+    "excluded": [
+      "Hotel transfer",
+      "Extra drinks or full meals",
+      "Personal shopping expenses"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Tsukiji Outer Market to Shibuya Alleys",
+        "description": "Meet at 10:00 AM in Tsukiji for seafood skewers, take the train to Asakusa for traditional sweets, visit Senso-ji Temple, and conclude in Shibuya's nonbei yokocho alleyways for yakitori and drinks."
+      }
+    ],
+    "availableDates": ["2026-05-23", "2026-05-26", "2026-05-28", "2026-06-01"],
+    "maxTravelers": 8,
+    "type": "Cultural",
+    "reviews": []
+  },
+  {
+    "id": 13,
+    "title": "Waterfront Walking Tour & Waterfront Valley Hike",
+    "location": "Sydney, Australia",
+    "days": 2,
+    "rating": 4.7,
+    "reviewsCount": 421,
+    "price": 129,
+    "tag": "Scenic",
+    "img": "https://images.pexels.com/photos/19357854/pexels-photo-19357854.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/19357854/pexels-photo-19357854.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "description": "Explore Sydney's majestic coastline. Walk along the historic Rocks district, traverse the famous Bondi to Coogee coastal path, and hike into the hidden waterfalls of the Royal National Park.",
+    "highlights": [
+      "Hike the spectacular Bondi to Bronte seaside cliffs",
+      "Explore Aboriginal rock carvings in Royal National Park",
+      "Lunch overlooking the iconic Opera House & Harbour Bridge",
+      "Swim in natural tide pools along the coastal trail"
+    ],
+    "included": [
+      "Professional hiking and heritage guides",
+      "Ferry tickets and National Park entry fees",
+      "Picnic lunch on Day 1, bistro lunch on Day 2",
+      "Sun protection pack (hat, sunscreen, water bottle)"
+    ],
+    "excluded": [
+      "Overnight hotel accommodation",
+      "Breakfasts and dinners",
+      "Airport transfers"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Sydney Harbour & Coastal walk",
+        "description": "Walk through The Rocks heritage streets, board a ferry to Manly Beach, and complete the coastal path hike ending with a gourmet picnic lunch."
+      },
+      {
+        "day": 2,
+        "title": "Royal National Park & Waterfalls",
+        "description": "Travel south to the Royal National Park, hike through eucalyptus forests, spot wild wallabies, and swim in the Wattamolla waterfall lagoon."
+      }
+    ],
+    "availableDates": ["2026-06-10", "2026-06-24", "2026-07-15"],
+    "maxTravelers": 14,
+    "type": "Nature",
+    "reviews": []
+  },
+  {
+    "id": 14,
+    "title": "All-Inclusive Open-Top Sightseeing Hop-On Hop-Off Tour",
+    "location": "London, UK",
+    "days": 1,
+    "rating": 4.5,
+    "reviewsCount": 1200,
+    "price": 42,
+    "tag": "City",
+    "img": "https://images.pexels.com/photos/16147203/pexels-photo-16147203.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/16147203/pexels-photo-16147203.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "description": "Explore London at your own leisure. Hop off at the Tower of London, Big Ben, Westminster Abbey, or Buckingham Palace, and hop back on the next bus whenever you are ready.",
+    "highlights": [
+      "Hop-On Hop-Off ticket valid for 24 hours across 3 routes",
+      "Free Thames River Cruise voucher included in the ticket",
+      "See over 40 top London sights with historical commentary",
+      "Special guided walking tour of London's royal guards"
+    ],
+    "included": [
+      "24-hour hop-on hop-off bus ticket",
+      "Thames river cruise shuttle pass",
+      "Kids activity booklet and crayons",
+      "Free high-speed Wi-Fi onboard the buses"
+    ],
+    "excluded": [
+      "Entrance tickets inside monuments",
+      "Food and drinks",
+      "Local tube/subway tickets"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "London Explorations",
+        "description": "Plan your own route with our map. Buses run every 10 minutes from 8:30 AM to 8:00 PM. Includes popular stops at Big Ben, Tower Bridge, and Hyde Park."
+      }
+    ],
+    "availableDates": ["2026-05-22", "2026-05-23", "2026-05-24", "2026-05-25", "2026-05-26"],
+    "maxTravelers": 60,
+    "type": "City",
+    "reviews": []
+  },
+  {
+    "id": 21,
+    "title": "Cairo Pyramids & Sphinx – Half Day Private Guided Tour",
+    "location": "Cairo, Egypt",
+    "days": 1,
+    "rating": 4.9,
+    "reviewsCount": 762,
+    "price": 75,
+    "tag": "History",
+    "img": "https://images.pexels.com/photos/36505441/pexels-photo-36505441.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/36505441/pexels-photo-36505441.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "description": "Travel back in time to the Pharaohs. Stand at the foot of the Great Pyramid of Giza, ride a camel across the desert sands, and admire the majestic face of the Great Sphinx accompanied by a professional Egyptologist.",
+    "highlights": [
+      "Private guided tour with an accredited Egyptologist",
+      "Includes entry tickets to Giza plateau and Sphinx",
+      "A scenic 30-minute camel ride with panoramic views",
+      "Air-conditioned door-to-door private hotel transfers"
+    ],
+    "included": [
+      "Private hotel pickup and drop-off in Cairo/Giza",
+      "Certified Egyptologist tour guide fees",
+      "Entrance fees to Giza Plateau",
+      "Cold bottled mineral water"
+    ],
+    "excluded": [
+      "Entrance ticket inside the Great Pyramid chamber (€20)",
+      "Lunch and restaurant drinks",
+      "Tipping (highly recommended in Egypt)"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Pyramids, Sphinx & Camel Trek",
+        "description": "Pickup from hotel at 8:00 AM, private drive to Giza, explore Khufu, Khafre, and Menkaure pyramids, ride camel across the dunes, visit the Valley Temple, stand by the Sphinx, and return to hotel by noon."
+      }
+    ],
+    "availableDates": ["2026-05-23", "2026-05-25", "2026-05-27", "2026-05-29"],
+    "maxTravelers": 6,
+    "type": "Cultural",
+    "reviews": []
+  },
+  {
+    "id": 22,
+    "title": "Kyoto Temples & Tea Ceremony Experience Tradition",
+    "location": "Kyoto, Japan",
+    "days": 1,
+    "rating": 4.9,
+    "reviewsCount": 548,
+    "price": 95,
+    "tag": "Culture",
+    "img": "https://images.pexels.com/photos/16226321/pexels-photo-16226321.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/16226321/pexels-photo-16226321.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "description": "Immerse yourself in Kyoto's spiritual heritage. Visit the Golden Pavilion (Kinkaku-ji), walk under thousands of vermilion torii gates at Fushimi Inari-Taisha, and participate in an authentic tea ceremony hosted by a certified master.",
+    "highlights": [
+      "Participate in a private, authentic Matcha tea preparation",
+      "Walk the thousands of torii gates at Fushimi Inari early morning",
+      "Learn temple etiquette and Zen history from local monks",
+      "Includes a traditional bento box lunch at a garden cafe"
+    ],
+    "included": [
+      "All temple admission fees in Kyoto",
+      "Private matcha tea ceremony and wagashi sweets",
+      "Traditional Japanese Bento box lunch",
+      "Licensed guide and local bus tickets"
+    ],
+    "excluded": [
+      "Kimono rental (available as upgrade)",
+      "Hotel pickup",
+      "Personal items"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Inari Gates to Zen Garden",
+        "description": "Meet at Kyoto Station at 8:30 AM, visit Fushimi Inari, take local train to Kinkakuji Golden Pavilion, enjoy garden bento lunch, and proceed to a traditional machiya house for the tea ceremony."
+      }
+    ],
+    "availableDates": ["2026-05-24", "2026-05-27", "2026-05-30", "2026-06-02"],
+    "maxTravelers": 10,
+    "type": "Cultural",
+    "reviews": []
+  },
+  {
+    "id": 23,
+    "title": "Colosseum & Roman Forum Expert Guide Underground",
+    "location": "Rome, Italy",
+    "days": 1,
+    "rating": 4.8,
+    "reviewsCount": 903,
+    "price": 59,
+    "tag": "History",
+    "img": "https://images.pexels.com/photos/36658966/pexels-photo-36658966.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/36658966/pexels-photo-36658966.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "description": "Walk the paths of gladiators and emperors. Skip the lines and enter the Colosseum through the Gladiator's Gate, explore the underground chambers where beasts were caged, and walk the paved streets of the Roman Forum.",
+    "highlights": [
+      "Skip-the-line VIP access tickets to the Colosseum",
+      "Access to the restricted Colosseum Underground & Arena Floor",
+      "Walk the Via Sacra of the Roman Forum with an expert archaeologist",
+      "Small headset provided to hear the guide clearly at all times"
+    ],
+    "included": [
+      "Fast-track Colosseum, Forum, and Palatine tickets",
+      "Licensed expert archaeologist tour guide",
+      "Personal audio headset systems",
+      "Bottled water"
+    ],
+    "excluded": [
+      "Hotel transport",
+      "Meals and snacks",
+      "Tipping for the guide"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Gladiators & Emperors Walk",
+        "description": "Meet near the Colosseum metro at 1:30 PM, enter through VIP check-in, explore the amphitheater and underground, walk to the Palatine Hill ruins, and finish at the Roman Forum."
+      }
+    ],
+    "availableDates": ["2026-05-22", "2026-05-24", "2026-05-26", "2026-05-28"],
+    "maxTravelers": 16,
+    "type": "Cultural",
+    "reviews": []
+  },
+  {
+    "id": 24,
+    "title": "Santorini Sunset Photography & Wine Tasting Tour",
+    "location": "Santorini, Greece",
+    "days": 1,
+    "rating": 4.9,
+    "reviewsCount": 387,
+    "price": 119,
+    "tag": "Art",
+    "img": "https://images.pexels.com/photos/1029011/pexels-photo-1029011.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/1029011/pexels-photo-1029011.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "description": "Capture the magic of Santorini. Explore the blue-domed churches of Oia, photograph the traditional villages of Pyrgos, and visit a cliffside winery to taste Assyrtiko wines as the sun sets over the Aegean caldera.",
+    "highlights": [
+      "Led by a professional travel & landscape photographer",
+      "Guided wine tasting of 4 local volcanic wines with local cheese",
+      "secret photography spots in Oia away from tourists",
+      "Air-conditioned minibus transportation throughout the island"
+    ],
+    "included": [
+      "Winery fees and wine tasting board",
+      "Professional photographer guiding services",
+      "Hotel pickup and drop-off in Santorini",
+      "Digital photography tips sheet"
+    ],
+    "excluded": [
+      "Camera gear (bring your own smartphone/DSLR)",
+      "Dinner",
+      "Tips"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Pyrgos Village to Oia Sunset",
+        "description": "Pickup from hotel at 3:00 PM, explore Pyrgos blue domes, visit Santo Wines for tasting and local food platters, and walk into Oia for the spectacular sunset photo session."
+      }
+    ],
+    "availableDates": ["2026-06-02", "2026-06-09", "2026-06-16", "2026-06-23"],
+    "maxTravelers": 8,
+    "type": "Adventure",
+    "reviews": []
+  },
+  {
+    "id": 31,
+    "title": "California Pacific Coast Whale-Watch Cruise at Sea",
+    "location": "San Diego, USA",
+    "days": 1,
+    "rating": 4.7,
+    "reviewsCount": 512,
+    "price": 79,
+    "tag": "Cruise",
+    "img": "https://images.pexels.com/photos/831084/pexels-photo-831084.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/831084/pexels-photo-831084.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "description": "Sail into the Pacific Ocean to observe the earth's largest creatures. Spot blue whales, grey whales, humpbacks, and schools of wild dolphins leaping alongside our custom double-deck whale watch yacht.",
+    "highlights": [
+      "Spot gray, blue, or humpback whales (seasonal)",
+      "Oceanographer narration explaining marine mammal behavior",
+      "Spacious double-deck catamaran with 360-degree viewing rails",
+      "Whale-sighting guarantee (free return ticket if none spotted)"
+    ],
+    "included": [
+      "3-hour catamaran cruise ticket",
+      "Licensed naturalist guide onboard",
+      "Soft drinks and coffee bar access",
+      "Whale sighting guarantee pass"
+    ],
+    "excluded": [
+      "Hotel transfer to San Diego harbor",
+      "Snacks and alcohol (available for purchase)",
+      "Sea sickness medication"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Whale Watching Cruise",
+        "description": "Board the vessel in San Diego Bay, sail out past Point Loma lighthouse into deep ocean currents, watch and document marine life, and cruise back to harbor."
+      }
+    ],
+    "availableDates": ["2026-05-23", "2026-05-24", "2026-05-25", "2026-05-26"],
+    "maxTravelers": 50,
+    "type": "Cruise",
+    "reviews": []
+  },
+  {
+    "id": 32,
+    "title": "Iceland & Arctic North Touring Walking Boat Tour",
+    "location": "Tromsø, Norway",
+    "days": 1,
+    "rating": 4.8,
+    "reviewsCount": 329,
+    "price": 149,
+    "tag": "Arctic",
+    "img": "https://images.pexels.com/photos/30918602/pexels-photo-30918602.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/30918602/pexels-photo-30918602.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "description": "Explore the icy fjords of the Arctic Circle. Sail past snowcapped mountains, search for white-tailed eagles and seals, and stop at a historic fishing village to warm up with traditional fish soup.",
+    "highlights": [
+      "Sail on a silent, hybrid-electric engine catamaran",
+      "Witness majestic Norwegian fjords and snowcapped peaks",
+      "Spot seals, porpoises, and sea eagles in their natural habitats",
+      "Enjoy hot traditional fish stew cooked using local recipes"
+    ],
+    "included": [
+      "Fjord sightseeing cruise (5 hours)",
+      "Thermal safety suit hire onboard",
+      "Traditional Norwegian fish soup and warm tea",
+      "Live educational commentary by marine guides"
+    ],
+    "excluded": [
+      "Thermal base layers and beanies",
+      "Hotel pickup",
+      "Alcoholic beverages"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Fjord Cruise & Fishing Village",
+        "description": "Depart from Tromsø center at 9:00 AM, sail into Ramfjorden, spot wildlife, dock at a century-old fish factory, taste local soups, and cruise back home."
+      }
+    ],
+    "availableDates": ["2026-11-10", "2026-11-20", "2026-12-05"],
+    "maxTravelers": 25,
+    "type": "Cruise",
+    "reviews": []
+  },
+  {
+    "id": 33,
+    "title": "Waterfront Walking Tour & Bay Cruise Combo Tour",
+    "location": "Cape Town, SA",
+    "days": 1,
+    "rating": 4.6,
+    "reviewsCount": 278,
+    "price": 99,
+    "tag": "Safari",
+    "img": "https://images.pexels.com/photos/14419909/pexels-photo-14419909.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/14419909/pexels-photo-14419909.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "description": "Explore Cape Town by land and sea. Walk around the historic V&A Waterfront, hear stories of Robben Island, and embark on a 90-minute bay cruise to view Table Mountain from the water.",
+    "highlights": [
+      "Walk the historical harbor paths of the V&A Waterfront",
+      "See Table Mountain from unique sea perspectives on a catamaran",
+      "Spot Cape Fur seals sunbathing on harbor jetties",
+      "Includes a seafood lunch voucher at a top harbor eatery"
+    ],
+    "included": [
+      "90-minute scenic bay cruise ticket",
+      "Guided harbor walking tour (2 hours)",
+      "Seafood basket lunch and drinks",
+      "Discount entry ticket Robben Island Gateway"
+    ],
+    "excluded": [
+      "Table Mountain cableway tickets",
+      "Robben Island ferry ride",
+      "Hotel transfers"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Waterfront Walk & Table Bay Sailing",
+        "description": "Meet at Waterfront clocktower at 10:00 AM, learn history of Cape Town harbor, enjoy fresh fish & chips lunch, and board the afternoon sailing boat for Table Bay views."
+      }
+    ],
+    "availableDates": ["2026-05-23", "2026-05-26", "2026-05-30"],
+    "maxTravelers": 20,
+    "type": "Cruise",
+    "reviews": []
+  },
+  {
+    "id": 34,
+    "title": "All-Inclusive Luxury Dinner Cruise with Live Show",
+    "location": "Dubai, UAE",
+    "days": 1,
+    "rating": 4.9,
+    "reviewsCount": 741,
+    "price": 189,
+    "tag": "Luxury",
+    "img": "https://images.pexels.com/photos/16092734/pexels-photo-16092734.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/16092734/pexels-photo-16092734.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "description": "Cruise past the glowing skyscrapers of Dubai Marina. Sit back on our air-conditioned glass houseboat and enjoy a 5-star international buffet, live Tanoura dancing, and violin performances.",
+    "highlights": [
+      "Cruise on a high-end luxury glass-enclosed houseboat",
+      "5-star international buffet prepared by premium chefs",
+      "Live entertainment including Tanoura dancing & fire shows",
+      "Sail past Dubai Eye (Ain Dubai) and iconic Marina skyline"
+    ],
+    "included": [
+      "2-hour luxury dinner cruise ticket",
+      "Five-star international buffet (Veg/Non-Veg)",
+      "Unlimited juices, mocktails, coffee, and tea",
+      "Live music and dance performances"
+    ],
+    "excluded": [
+      "Alcoholic beverages (available on cash bar)",
+      "Hotel transfers (available as add-on)",
+      "Professional photos on deck"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Dubai Marina Dinner Cruise",
+        "description": "Boarding at 8:00 PM in Dubai Marina, welcome drinks served, set sail by 8:30 PM, buffet dinner opens, live Tanoura dance show on the upper deck, and return to dock at 10:30 PM."
+      }
+    ],
+    "availableDates": ["2026-05-22", "2026-05-23", "2026-05-24", "2026-05-25", "2026-05-26"],
+    "maxTravelers": 80,
+    "type": "Cruise",
+    "reviews": []
+  }
+]

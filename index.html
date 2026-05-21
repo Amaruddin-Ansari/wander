@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wander World – Find Next Place To Visit</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="" class="logo">
+        <span>Wander World </span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#">Home</a>
+        <a href="#">Tour</a>
+        <a href="#">Destination</a>
+        <a href="#">Activites</a>
+        <a href="#">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="login.html" class="btn-login">Login</a>
+        <a href="login.html" class="btn-signup">Sign Up</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero"> 
+    <video autoplay muted loop class="hero-video">
+      <source src="image/14610977_3840_2160_30fps.mp4"  type="video/mp4">
+  </video>
+
+    <div class="hero-content container">
+      <h1 class="hero-title">Find Next Place<br /><em>To Visit</em></h1>
+      <p class="hero-sub">Discover amazing destinations around the world with our curated travel experiences</p>
+      <div class="search-bar">
+        <div class="search-field">
+          <label>Where</label>
+          <input type="text" placeholder="Search destination..." />
+        </div>
+        <div class="search-field">
+          <label>When</label>
+          <input type="date" placeholder="Pick a date" />
+        </div>
+        <div class="search-field">
+          <label>Trip Type</label>
+          <select>
+            <option>All Types</option>
+            <option>Adventure</option>
+            <option>Cultural</option>
+            <option>Beach</option>
+          </select>
+        </div>
+        <button class="btn-search">Search</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SPECIAL OFFERS ========== -->
+  <section class="section offers-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Special Offers</h2>
+        <a href="#" class="view-all">View All →</a>
+      </div>
+      <div class="offers-grid">
+        <div class="offer-card offer-card--orange">
+          <div class="offer-badge">Up to 20% Off</div>
+          <p>Early Bird Deals on Top Destinations</p>
+          <button class="btn-offer">Book Now</button>
+          <div class="offer-img">✈️</div>
+        </div>
+        <div class="offer-card offer-card--blue">
+          <div class="offer-badge">New</div>
+          <p>Are You Ready To Turkey Tour?</p>
+          <button class="btn-offer">Explore</button>
+          <div class="offer-img">🎈</div>
+        </div>
+        <div class="offer-card offer-card--purple">
+          <p>Discover The Wow Of Europe</p>
+          <button class="btn-offer">See Deals</button>
+          <div class="offer-img">🏰</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== POPULAR TOURS ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Find Popular Tours</h2>
+        <a href="#" class="view-all">View All →</a>
+      </div>
+      <div class="tours-grid" id="popularTours">
+        <!-- JS rendered -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TRENDING DESTINATIONS ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Trending Destinations</h2>
+        <a href="#" class="view-all">Show More →</a>
+      </div>
+      <div class="dest-grid" id="trendingDest">
+        <!-- JS rendered -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TOP DEALS ========== -->
+  <section class="section deals-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Top Deals Worldwide</h2>
+        <a href="#" class="view-all">View All →</a>
+      </div>
+      <div class="deals-grid" id="topDeals">
+        <!-- JS rendered -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CITY TOURS ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>City Tours</h2>
+        <a href="#" class="view-all">View All →</a>
+      </div>
+      <div class="tours-grid" id="cityTours">
+        <!-- JS rendered -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CULTURAL TOURS ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Cultural Tours</h2>
+        <a href="#" class="view-all">View All →</a>
+      </div>
+      <div class="tours-grid" id="culturalTours">
+        <!-- JS rendered -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROMO BANNER ========== -->
+  <section class="promo-banner">
+    <div class="container promo-inner">
+      <div class="promo-text">
+        <h3>7 Reasons to Plan a Trip to Luxes in 2024</h3>
+        <p>Explore remarkable experiences, breathtaking landscapes. Start your adventure now!</p>
+        <a href="#" class="btn-promo">Find Out More</a>
+      </div>
+      <div class="promo-img">🗺️</div>
+    </div>
+  </section>
+
+  <!-- ========== DAY CRUISES ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Day Cruises</h2>
+        <a href="#" class="view-all">View All →</a>
+      </div>
+      <div class="tours-grid" id="dayCruises">
+        <!-- JS rendered -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== KEEP PLANNING BANNER ========== -->
+  <section class="keep-planning">
+    <div class="container keep-inner">
+      <div>
+        <h3>Keep on Planning</h3>
+        <p>Find your dream destination and make unforgettable memories.</p>
+        <a href="#" class="btn-keep">Start Now</a>
+      </div>
+      <div class="keep-img">🏙️</div>
+    </div>
+  </section>
+
+  <!-- ========== WHY CHOOSE ========== -->
+  <section class="section why-section">
+    <div class="container">
+      <h2 class="why-title">Why choose Tours?</h2>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon">✈️</div>
+          <h4>Effortless Travel</h4>
+          <p>Book flights, hotels, and tours all in one place with complete ease.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🌟</div>
+          <h4>Millions of Reviews</h4>
+          <p>Read honest traveller reviews to make the best travel decisions.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🛡️</div>
+          <h4>Quality Guaranteed</h4>
+          <p>Every tour is vetted for quality so you can travel with confidence.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">📞</div>
+          <h4>24/7 Support</h4>
+          <p>Our team is always available to assist you wherever you are in the world.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TRAVEL ARTICLES ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Travel Articles</h2>
+        <a href="#" class="view-all">View All →</a>
+      </div>
+      <div class="articles-grid" id="articles">
+        <!-- JS rendered -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NEWSLETTER ========== -->
+  <section class="newsletter">
+    <div class="container newsletter-inner">
+      <p>Signup to our emails and never miss any offers</p>
+      <div class="newsletter-form">
+        <input type="email" placeholder="Enter your email" />
+        <button>Subscribe</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="logo logo--white">
+          Wonder World 
+        </div>
+        <p> kalyanpur kursi Lucknow <br/>India 226022</p>
+        <p>hello@wonderworld.com</p>
+        <div class="social-links">
+          <a href="#">f</a><a href="#">t</a><a href="#">in</a><a href="#">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Tour Guides</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Affiliates</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <ul>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Newsletter</h5>
+        <p>Subscribe for travel tips and exclusive offers.</p>
+        <div class="footer-subscribe">
+          <input type="email" placeholder="Your email" />
+          <button>→</button>
+        </div>
+        <h5 style="margin-top:1.2rem;">Mobile App</h5>
+        <div class="app-badges">
+          <a href="#" class="app-badge">🍎 App Store</a>
+          <a href="#" class="app-badge">🤖 Google Play</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© 2026 WanderWorld. All rights reserved.</p>
+      <p><a href="#">Privacy Policy</a> · <a href="#">Terms</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

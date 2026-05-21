@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "badge": "Up to 20% Off",
+    "title": "Early Bird Deals on Top Destinations",
+    "btnText": "Book Now",
+    "img": "✈️",
+    "colorClass": "offer-card--orange",
+    "code": "EARLYBIRD"
+  },
+  {
+    "id": 2,
+    "badge": "New",
+    "title": "Are You Ready To Turkey Tour?",
+    "btnText": "Explore",
+    "img": "🎈",
+    "colorClass": "offer-card--blue",
+    "code": "TURKEY26"
+  },
+  {
+    "id": 3,
+    "badge": "Exclusive",
+    "title": "Discover The Wow Of Europe",
+    "btnText": "See Deals",
+    "img": "🏰",
+    "colorClass": "offer-card--purple",
+    "code": "EUROPE15"
+  }
+]

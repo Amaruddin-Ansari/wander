@@ -1,0 +1,42 @@
+[
+  {
+    "id": "bali",
+    "name": "Bali",
+    "tours": "120+ Tours",
+    "img": "https://images.pexels.com/photos/35343781/pexels-photo-35343781.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "description": "Indulge in spiritual temples, volcanic mountains, iconic rice paddies, and sandy beaches.",
+    "country": "Indonesia"
+  },
+  {
+    "id": "rome",
+    "name": "Rome",
+    "tours": "98 Tours",
+    "img": "https://images.pexels.com/photos/32199907/pexels-photo-32199907.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "description": "Step into history, art, mouth-watering gelato, and historic structures like the Colosseum.",
+    "country": "Italy"
+  },
+  {
+    "id": "thailand",
+    "name": "Thailand",
+    "tours": "150+ Tours",
+    "img": "https://images.pexels.com/photos/31188945/pexels-photo-31188945.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "description": "Explore majestic temples, pristine islands, bustling street markets, and tropical jungles.",
+    "country": "Thailand"
+  },
+  {
+    "id": "paris",
+    "name": "Paris",
+    "tours": "88 Tours",
+    "img": "https://images.pexels.com/photos/34199634/pexels-photo-34199634.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "description": "Sip café au lait, stroll along the Seine, and admire the majestic Eiffel Tower.",
+    "country": "France"
+  },
+  {
+    "id": "bangkok",
+    "name": "Bangkok",
+    "tours": "74 Tours",
+    "img": "https://images.pexels.com/photos/28984865/pexels-photo-28984865.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "description": "Marvel at ornate shrines, navigate canals, and indulge in world-famous street food.",
+    "country": "Thailand"
+  }
+]

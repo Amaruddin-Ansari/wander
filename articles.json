@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "date": "12/07/2024 · Sun Bekele",
+    "category": "Adventure",
+    "title": "Exploring the Serengeti: A Wildlife Adventure in Tanzania",
+    "excerpt": "Embark on an unforgettable journey through one of Africa's most iconic national parks.",
+    "img": "https://images.pexels.com/photos/10222036/pexels-photo-10222036.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "content": "Serengeti National Park is globally renowned for its wealth of leopards, lions, cheetahs, and the incredible annual migration of millions of wildebeests, zebras, and gazelles. Planning a trip here requires understanding seasons, safari routes, and choosing local guides."
+  },
+  {
+    "id": 2,
+    "date": "08/30/2024 · Tia Moore",
+    "category": "Culture",
+    "title": "Experiencing the Grandeur of a Masala Celebration",
+    "excerpt": "Dive into the colorful traditions and vibrant festivities of India's most beloved festival.",
+    "img": "https://images.pexels.com/photos/8240536/pexels-photo-8240536.png?auto=compress&cs=tinysrgb&w=800",
+    "content": "India's traditional celebrations are sensory explosions of colors, spices, dances, and ancient rituals. Read how to respectfully attend, what garments to wear, and how to immerse yourself in the warm hospitality of the locals."
+  },
+  {
+    "id": 3,
+    "date": "09/11/2024 · James Carter",
+    "category": "Beach",
+    "title": "How to Plan the Ultimate Sri Lanka Beach Luxury",
+    "excerpt": "Discover pristine shores, hidden coves, and spectacular reef diving spots along Sri Lanka's coast.",
+    "img": "https://images.pexels.com/photos/35511613/pexels-photo-35511613.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "content": "From the gold-sand surf havens of Hikkaduwa to the quiet palm-fringed arcs of Nilaveli, Sri Lanka is a tropical island dream. Learn when to go, how to commute, and the top beachside boutique resorts that support eco-conscious marine conservation."
+  }
+]
